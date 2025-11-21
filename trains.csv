@@ -1,0 +1,12 @@
+TrainNo,TrainName,Source,Destination,TotalSeats,Fare
+12001,Shatabdi Express,New Delhi,Amritsar,200,850.0
+19015,Saurashtra Express,Mumbai,Rajkot,150,620.0
+12952,Mumbai Rajdhani,New Delhi,Mumbai,180,1450.0
+12301,Howrah Rajdhani,Howrah,New Delhi,220,1350.0
+12627,Karnataka Express,Bengaluru,New Delhi,250,1250.0
+12841,Coromandel Express,Chennai,Kolkata,200,980.0
+1212,lol,hahaha,hehehe,45,45656.0
+898989,Tata slow,mirzapur,wasseypur,84,20.0
+2323,GaribRath,Wasseypur,Mirzapur,67,200.0
+1111,CoalRider,Mirzapur,wasseypur,44,250.0
+0007,AvengersAssemble,New York,Titan,30,300.0
